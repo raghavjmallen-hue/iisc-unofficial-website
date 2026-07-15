@@ -116,3 +116,23 @@ lightbox.style.display="none";
 }
 
 });
+window.addEventListener("load",()=>{
+
+const loader=document.getElementById("loader");
+const page=document.getElementById("page");
+
+setTimeout(()=>{
+
+loader.style.opacity="0";
+
+page.classList.add("show");
+
+setTimeout(()=>{
+
+loader.style.display="none";
+
+},900);
+
+},1800);
+
+});
