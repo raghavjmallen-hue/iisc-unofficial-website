@@ -248,20 +248,16 @@ width:100%;
 /* ================= NAVBAR ================= */
 
 .navbar{
-    overflow:hidden;
+    
 
     position:fixed;
 
-    top:20px;
+    top: 15px;
 
-    left:50%;
-
-    transform:translateX(-50%);
-
-    width:90%;
-
-    max-width:1200px;
-
+    width:92%;
+max-width:1200px;
+left:50%;
+transform:translateX(-50%);
     display:flex;
 
     justify-content:space-between;
@@ -270,7 +266,7 @@ width:100%;
 
     padding:15px 35px;
 
-    background:rgba(255,255,255,.12);
+    background:transparent;
 
     backdrop-filter:blur(18px);
 
@@ -430,27 +426,25 @@ left:100%;
 
 .navbar.scrolled{
 
-    background:rgba(0, 33, 71, 0.96);
+    background:white;
 
     backdrop-filter:blur(25px);
 
     -webkit-backdrop-filter:blur(25px);
 
-    box-shadow:0 10px 35px rgba(0,0,0,.25);
+        box-shadow: 0 5px 20px rgba(0,0,0,.15);
 
     border:1px solid rgba(255,255,255,.08);
 
-    top:10px;
+    
 
 }
 .navbar.scrolled .logo{
-
-    color:#ffffff;
-
+    color:#003366;
 }
 .navbar.scrolled .nav-links a{
 
-    color:white;
+    color:#003366;
 
     font-weight:600;
 
@@ -1585,7 +1579,7 @@ left:10px;
 
 }
 /* Page Animation */
-
+/*
 #page{
 
     opacity:0;
@@ -1602,4 +1596,4 @@ left:10px;
 
     transform:scale(1);
 
-}
+} */

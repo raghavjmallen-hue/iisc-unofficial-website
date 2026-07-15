@@ -66,18 +66,14 @@ menuToggle.addEventListener("click", function () {
     navLinks.classList.toggle("active");
 
 });
-window.addEventListener("scroll",function(){
+const navbar = document.querySelector(".navbar");
 
-    const navbar=document.querySelector(".navbar");
+window.addEventListener("scroll", () => {
 
-    if(window.scrollY>80){
-
+    if (window.scrollY > 50) {
         navbar.classList.add("scrolled");
-
-    }else{
-
+    } else {
         navbar.classList.remove("scrolled");
-
     }
 
 });
