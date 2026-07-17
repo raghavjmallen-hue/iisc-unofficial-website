@@ -132,3 +132,88 @@ loader.style.display="none";
 },1800);
 
 });
+const texts = [
+    "Excellence in Science",
+    "Engineering & Innovation",
+    "World-Class Research",
+    "Welcome to IISc Bangalore"
+];
+
+let textIndex = 0;
+let charIndex = 0;
+
+const typing = document.getElementById("typing");
+
+function typeText() {
+
+    if (charIndex < texts[textIndex].length) {
+
+        typing.innerHTML += texts[textIndex].charAt(charIndex);
+
+        charIndex++;
+
+        setTimeout(typeText, 80);
+
+    } else {
+
+        setTimeout(eraseText, 1800);
+
+    }
+
+}
+
+function eraseText() {
+
+    if (charIndex > 0) {
+
+        typing.innerHTML = texts[textIndex].substring(0, charIndex - 1);
+
+        charIndex--;
+
+        setTimeout(eraseText, 40);
+
+    } else {
+
+        textIndex++;
+
+        if (textIndex >= texts.length) {
+
+            textIndex = 0;
+
+        }
+
+        setTimeout(typeText, 300);
+
+    }
+
+}
+
+typeText();
+const cards = document.querySelectorAll(".department-card");
+
+cards.forEach(card => {
+
+    card.addEventListener("mousemove", (e) => {
+
+        const rect = card.getBoundingClientRect();
+
+        const x = e.clientX - rect.left;
+
+        const y = e.clientY - rect.top;
+
+        const rotateY = ((x / rect.width) - 0.5) * 16;
+        const rotateX = ((y / rect.height) - 0.5) * -16;
+
+        card.style.transform =
+            `perspective(1000px) rotateX(${rotateX}deg) rotateY(${rotateY}deg) scale(1.05)`;
+
+    });
+
+    card.addEventListener("mouseleave", () => {
+
+        card.style.transform =
+            "perspective(1000px) rotateX(0deg) rotateY(0deg) scale(1)";
+
+    });
+
+});
